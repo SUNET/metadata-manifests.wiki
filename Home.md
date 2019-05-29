@@ -13,8 +13,9 @@ The proposed API and schema relies on JSON-LD to provide a simple mechanism for 
 [[images/metadata-manifests-architecture.svg]]
 
 * We make no assumptions that metadata consumers are able to access the actual data. This is a user choice.
-* In our reference implementation we use the BagIt File Container specification ([RFC 8493](https://tools.ietf.org/html/rfc8493)) but that is not part of our proposed API
+* In our reference implementation we use the BagIt File Container specification but that is not part of the proposed API - other ways to organize data is possible.
 * The proposed API layers over the S3 storage API and works exclusively on/with JSON-LD objects
+* The API provides REST access to a JSON-LD object implementing the object model below. By de-referencing the links in the _manifest_ it is possible to find associated metadata objects. The manifest also includes information about which schema each metadata object implements.
 
 ## Object Model
 
