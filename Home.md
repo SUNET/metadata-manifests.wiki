@@ -24,4 +24,4 @@ The proposed API and schema relies on JSON-LD to provide a simple mechanism for 
 * A manifest is a list of IRIs referencing a metadata object associated with the resource of the JSON-LD
 * Each manifest member IRI has an associated schema IRI which references the schema (type) of the manifest member.
 
-Simply put a metadata manifest is a list of typed metadata references. In our reference implementation the JSON-LD object represents a view of the "tag files" in the BagIt container.
+Simply put a metadata manifest is a list of typed metadata references. In our reference implementation the JSON-LD object represents a view of the "tag files" in the BagIt container. In addition the model relies on a couple of Dublin Core terms to define the publisher and rights holder of the container. This is intended to be used for discovery purposes.
