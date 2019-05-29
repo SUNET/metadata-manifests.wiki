@@ -10,4 +10,4 @@ The proposed API and schema relies on JSON-LD to provide a simple mechanism for 
 
 ## Architecture
 
-
+[[images/metadata-manifests-architecture.svg]]
