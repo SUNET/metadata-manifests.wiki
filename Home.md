@@ -31,7 +31,7 @@ Simply put a metadata manifest is a list of typed metadata references. In our re
 ```json-ld
 {
   "@context": {
-	  "mm": "https://github.com/SUNET/metadata-manifest",
+	  "mm": "https://github.com/SUNET/metadata-manifests",
 	  "dct": "http://purl.org/dc/terms/",
 	  "manifest": { "@id": "mm:manifest", "@type": "@id" },
 	  "schema": { "@id": "mm:schema", "@type": "@id" },
@@ -39,7 +39,7 @@ Simply put a metadata manifest is a list of typed metadata references. In our re
 	  "creator": { "@id": "dct:creator" },
 	  "rightsHolder": { "@id": "dct:rightsHolder" },
   },
-  "@id": "https://github.com/SUNET/metadata-manifest",
+  "@id": "https://github.com/SUNET/metadata-manifests/mm.jsonld",
   "publisher": "Swedish University Network (SUNET)",
 }
 ```
