@@ -10,6 +10,11 @@ Each API endpoint is assumed to be associated with a single storage administrati
 
 ### Root JSON-LD object
 
+The client performs a GET request on `/manifest/{objectref}` to obtain a JSON-LD object. The 'manifest' key in the JSON object is a list of JSON objects with two keys: an `@id` referencing a metadata object an a `schema` key referencing the type of schema - this MUST be the URI of the schema - i.e the schema namespace URI.
+
+In the example below relative URIs are used for readability but the server could choose to return compact or flattened JSON-LD instead.
+
+**Example**
 ```
 GET /manifest/{objectref}
 Content-Type: application/ld+json
