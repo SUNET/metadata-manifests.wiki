@@ -20,3 +20,8 @@ The proposed API and schema relies on JSON-LD to provide a simple mechanism for 
 ## Object Model
 
 [[images/metadata-manifests-objectmodel.svg]]
+
+* A manifest is a list of IRIs referencing a metadata object associated with the resource of the JSON-LD
+* Each manifest member IRI has an associated schema IRI which references the schema (type) of the manifest member.
+
+Simply put a metadata manifest is a list of typed metadata references. In our reference implementation the JSON-LD object represents a view of the "tag files" in the BagIt container.
