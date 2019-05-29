@@ -6,7 +6,7 @@ In the examples below the API is running on api.example.com.
 
 ## API methods
 
-Each API endpoint is assumed to be associated with a single storage administrative domain.
+Each API endpoint is assumed to be associated with a single storage administrative domain, eg a single S3 "region" or cluster. Access to metadata in multiple regions can be provided by a single API endpoint if the region or cluster is encoded as part of the objectref.
 
 ### Root JSON-LD object
 
