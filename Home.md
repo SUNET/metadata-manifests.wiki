@@ -1,6 +1,6 @@
-# Metadata Manifest
+# Metadata Manifests
 
-The metadata manifest is an API and a JSON-LD schema used to provide discovery for metadata associated with datasets. The reference implementation provides discovery, indexing and metadata access for S3-based object stores using the BagIt (RFC 8493) File Packaging Format version 1.0 as the convention for how data is organized.
+Metadata manifest is an API and a JSON-LD schema used to provide discovery for metadata associated with datasets (primarily) in object stores. The reference implementation provides discovery, indexing and metadata access for S3-based object stores using the BagIt (RFC 8493) File Packaging Format version 1.0 as the convention for how data is organized.
 
 ## Problem statement
 
