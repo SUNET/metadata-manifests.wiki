@@ -13,3 +13,8 @@ Den första versionen kommer uppfylla följande behov:
 6. Doris anropar MM för att plocka fram metadata om lagringsobjekt inklusive objektlista
 7. Doris anropar MM för att låsa lagringsobjekt för publicering
 8. MM kan returnera access-länkar för lagringsobjekt
+
+På backlog i nästa steg
+
+* Doris kan skicka metadata till lagringsobjekt via MM
+* Auktorisationsmodell på användarnivå
