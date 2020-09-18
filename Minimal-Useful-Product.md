@@ -12,3 +12,4 @@ Den första versionen kommer uppfylla följande behov:
 5. Doris anropar MI för att lista alla lagringsobjekt associerat med inloggad användare
 6. Doris anropar MM för att plocka fram metadata om lagringsobjekt inklusive objektlista
 7. Doris anropar MM för att låsa lagringsobjekt för publicering
+8. MM kan returnera access-länkar för lagringsobjekt
